@@ -71,4 +71,7 @@ spark-submit validate_report.py
 `data/report/{ml_metrics,pipeline_report}.json`.
 
 ## Team
-Add the 3 team members' names here.
+MALAK YOUSRI 42310432
+TASNEEM ESSAM 42310516
+ASMAA KHAIRY 42310020
+ESRAA KHATEEB 42310532
