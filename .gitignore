@@ -1,0 +1,11 @@
+data/clean/
+data/analysis/
+data/model/
+data/stream_in/
+data/stream_out/
+data/checkpoints/
+data/report/
+data/raw/*.csv
+__pycache__/
+logs/
+*.pyc
