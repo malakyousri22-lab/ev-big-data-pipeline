@@ -44,7 +44,7 @@ def main():
         .option("maxFilesPerTrigger", 2)
         .json(config.STREAM_IN)
         .withColumn("event_ts", F.to_timestamp("event_time"))
-        .withWatermark("event_ts", "1 minute")
+        .withWatermark("event_ts", "5 seconds")
     )
 
     # ML scoring on the live stream
